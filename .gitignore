@@ -1,0 +1,69 @@
+
+# Node.js
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+
+# Strapi
+
+.tmp/
+.cache/
+build/
+dist/
+exports/
+
+# Uploads (fichiers uploadés par les utilisateurs)
+public/uploads/*
+!public/uploads/.gitkeep
+
+
+# Variables d'environnement 
+
+.env
+.env.*
+!.env.example
+
+
+# Base de données SQLite 
+
+*.db
+*.sqlite
+
+
+# Système d'exploitation
+
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+desktop.ini
+
+
+# Éditeurs / IDEs
+
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+
+# Logs
+
+logs/
+*.log
+
+
+# Coverage / Tests
+
+coverage/
+.nyc_output/
+
+README.md
+SupTaskFlow .pdf
